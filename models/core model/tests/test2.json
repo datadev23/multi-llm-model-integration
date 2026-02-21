@@ -1,0 +1,11 @@
+{
+  "location": {
+    "city": "Tokyo",
+    "country": "Japan",
+    "coordinates": {
+      "latitude": 35.6895,
+      "longitude": 139.6935
+    }
+  },
+  "description": "Tokyo is the capital city of Japan, located in the southeastern part of the main island Honshu."
+}

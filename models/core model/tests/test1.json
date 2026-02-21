@@ -1,0 +1,12 @@
+
+{
+  "location": {
+    "city": "Paris",
+    "country": "France",
+    "coordinates": {
+      "latitude": 48.8566,
+      "longitude": 2.3522
+    }
+  },
+  "description": "Paris is the capital city of France, located in the northern central part of the country."
+}
